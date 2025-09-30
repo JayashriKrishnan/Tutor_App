@@ -1,0 +1,56 @@
+---------------------------------------------------
+PROJECT: Tutor Booking App (.gitignore)
+Place this file in the root directory (e.g., Tutor booking appln/)
+---------------------------------------------------
+1. DEPENDENCIES AND ENVIRONMENT (CRITICAL)
+------------------------------------------
+Dependency directories
+node_modules
+
+Environment variables (NEVER COMMIT SECRETS)
+.env
+.env.local
+.env.*.local
+*.local # Catch all other local environment overrides
+
+2. BUILD OUTPUT AND COMPILATION
+------------------------------------------
+TypeScript compilation output
+/backend/dist
+*.tsbuildinfo
+
+Frontend build output (Vite/React)
+/frontend/dist
+
+Other build/cache folders
+dist
+dist-ssr
+.vite/
+.tsbuildinfo
+
+3. LOGS, DEBUGGING, AND LOCK FILES
+------------------------------------------
+Logs and debug files
+logs
+.log
+npm-debug.log
+yarn-debug.log*
+pnpm-debug.log*
+
+4. OPERATING SYSTEM & EDITOR FILES
+------------------------------------------
+macOS
+.DS_Store
+
+Windows
+Thumbs.db
+
+IDE/Editor Files
+.vscode/
+!.vscode/extensions.json # Keep extensions.json to share recommendations
+.idea/
+*.suo
+.ntvs
+*.njsproj
+*.sln
+*.swp
